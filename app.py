@@ -47,8 +47,10 @@ video_path = "istockphoto-2101655979-640_adpp_is.mp4"
 cap = cv2.VideoCapture(video_path)
 
 # Get video properties
-frame_width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
-frame_height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+# frame_width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
+# frame_height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+frame_width = 1280
+frame_height = 720
 fps = int(cap.get(cv2.CAP_PROP_FPS))
 
 # Create VideoWriter object
